@@ -1,0 +1,108 @@
+/* Search Query Page Styles */
+.route-page-body {
+  min-height: calc(100vh - 70px);
+  background-color: #0f171e;
+  padding: 30px 0;
+}
+
+.empty-view-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.empty-view-container h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.empty-view-container p {
+  font-size: 16px;
+  color: #aaa;
+  font-family: 'Roboto', sans-serif;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.loader-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+/* Movie Cards Grid */
+.container-fluid {
+  padding: 0 15px;
+}
+
+.row {
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col-12, .col-sm-6, .col-md-4, .col-lg-3 {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .route-page-body {
+    padding: 20px 0;
+  }
+  
+  .empty-view-container {
+    min-height: 50vh;
+  }
+  
+  .empty-view-container h1 {
+    font-size: 24px;
+  }
+  
+  .empty-view-container p {
+    font-size: 14px;
+  }
+  
+  .loader-container {
+    min-height: 50vh;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .route-page-body {
+    padding: 15px 0;
+  }
+  
+  .empty-view-container h1 {
+    font-size: 20px;
+  }
+  
+  .col-12 {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+
+/* Utility Classes */
+.text-white {
+  color: #fff !important;
+}
+
+.p-0 { padding: 0 !important; }
+.m-0 { margin: 0 !important; }
+.mt-3 { margin-top: 1rem !important; }

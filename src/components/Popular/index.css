@@ -1,0 +1,73 @@
+/* Popular Page Styles */
+.route-page-body {
+  min-height: calc(100vh - 70px);
+  background-color: #0f171e;
+  padding: 30px 0;
+}
+
+.loader-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+/* Bootstrap grid overrides for movie cards */
+.container-fluid {
+  padding: 0 15px;
+}
+
+.row {
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col-12, .col-sm-6, .col-md-4, .col-lg-3 {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .route-page-body {
+    padding: 20px 0;
+  }
+  
+  .loader-container {
+    min-height: 50vh;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .route-page-body {
+    padding: 15px 0;
+  }
+  
+  .col-12 {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+
+/* Error State */
+.text-center {
+  text-align: center !important;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
+
+.text-white {
+  color: #fff !important;
+}
+
+/* Additional utility classes if needed */
+.p-0 { padding: 0 !important; }
+.m-0 { margin: 0 !important; }
